@@ -5,6 +5,7 @@ Projeto desenvolvido no contexto de um curso do CPTEC/INPE. O repositório reún
 Este material registra um projeto educacional e experimental. Não representa um produto oficial do CPTEC/INPE nem uma estação calibrada para uso operacional.
 
 ![Esquematica](fotos/esquematica.png)
+https://app.cirkitdesigner.com/project/09a98037-4899-45e3-86a9-9f7d67001d31
 
 ## Fotos
 
