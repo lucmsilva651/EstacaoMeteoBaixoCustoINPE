@@ -1,0 +1,14 @@
+# Documentos editáveis e materiais de trabalho não publicados
+*.docx
+*.doc
+~$*
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Saídas locais comuns do Arduino IDE
+build/
+*.hex
+*.elf
