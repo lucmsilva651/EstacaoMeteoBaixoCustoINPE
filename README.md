@@ -4,7 +4,13 @@ Projeto desenvolvido no contexto de um curso do CPTEC/INPE. O repositório reún
 
 Este material registra um projeto educacional e experimental. Não representa um produto oficial do CPTEC/INPE nem uma estação calibrada para uso operacional.
 
-![Esquematica](esquematica.png)
+![Esquematica](fotos/esquematica.png)
+
+## Fotos
+
+| ![Durante a montagem](fotos/IMG_20261128_092207465.jpg) | ![Testes em abrigo](fotos/IMG_20261128_114828681.jpg) |
+|---|---|
+| Durante a montagem física | Testes em abrigo |
 
 ## O que há neste repositório
 
